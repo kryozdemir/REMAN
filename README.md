@@ -1,7 +1,75 @@
 # REMAN
+
 **Risk-Directed Empirical Multi-Hypothesis Aerial Navigation**
 
-Private research repository staging package for the REMAN manuscript. REMAN allocates empirical pedestrian-motion hypotheses according to predicted geometric risk, combines them with a goal-directed three-dimensional planner, and retains a frozen PPO fallback. No additional PPO training is required by the reported approach.
+REMAN combines risk-directed empirical pedestrian-motion prediction, goal-directed three-dimensional trajectory evaluation, and a frozen recurrent PPO fallback. It selects the pedestrian receiving additional motion hypotheses according to predicted geometric risk rather than nearest-person distance alone. No additional PPO training is needed by the reported approach.
+
+**Research status:** Manuscript and private reproducibility repository in preparation.
+
+[Method](#method) · [Experimental results](#experimental-results) · [Gazebo/PX4](#gazebopx4-evaluation) · [Reproduction](#reproduce-the-reported-statistical-analysis) · [License](#license-and-attribution)
+
+## Method
+
+![REMAN architecture](docs/preview/architecture.png)
+
+The primary planner evaluates candidate three-dimensional trajectories against empirical motion alternatives. The pretrained policy is used as a fallback; the planner supplies vertical commands. The HBS-derived empirical bank contains 11,474 retrieval windows from 582 pedestrians; its person-disjoint calibration set contains 2,771 windows from 145 pedestrians. See [data provenance](docs/provenance/status.md).
+
+## Experimental results
+
+### Navigation success
+
+| Evaluation | Scenarios per method | CV | CA | ECMH | REMAN |
+|:---|---:|---:|---:|---:|---:|
+| Mixed retrospective scenarios | 293 | 99.32% | — | 99.66% | **100.00%** |
+| Recorded motion | 58 | 96.55% | — | 96.55% | **96.55%** |
+| Synthetic challenge | 250 | 93.60% | 96.80% | 97.60% | **98.00%** |
+| Gazebo/PX4 | 25 | 88.00% | 88.00% | — | **92.00%** |
+
+CV: constant velocity; CA: constant acceleration; ECMH: nearest-person empirical conditional multi-hypothesis allocation. An em dash indicates a method not evaluated in that protocol. The protocols are not pooled.
+
+![Navigation success rates and confidence intervals](docs/preview/success.png)
+
+On the synthetic challenge, REMAN improved success relative to CV by 4.4 percentage points (Holm-adjusted paired test p = 0.0222). The differences relative to CA and ECMH were not statistically significant. The Gazebo/PX4 success-rate difference is descriptive and was not statistically significant.
+
+[Outcome counts](publication/results/tables/T01_navigation_outcomes.csv) · [Confidence intervals](publication/results/tables/T02_success_intervals.csv) · [Paired success tests](publication/results/tables/T03_paired_success_tests.csv)
+
+### Synthetic challenge: hypotheses and computation
+
+| Method | Mean retained hypotheses | Mean decision computation (ms) |
+|:---|---:|---:|
+| CV | 1.000 | 73.19 |
+| CA | 1.000 | 73.34 |
+| ECMH | 3.490 | 146.10 |
+| REMAN | 3.401 | 138.30 |
+
+Hypothesis counts are decision-weighted; computation values are trial-level means across all 250 matched scenarios per method. Relative to ECMH, REMAN uses fewer hypotheses and has a lower average computation time in this benchmark. These measured decision times do not establish a real-time guarantee.
+
+The common-success synthetic replay also yields a paired mean minimum swept clearance difference of +0.00585 m for REMAN versus ECMH (Holm-adjusted p = 0.00982; 230 shared successful scenarios). This is a conditional geometric measure.
+
+[Navigation metrics](publication/results/tables/T04_navigation_metrics.csv) · [Mechanism data](publication/results/tables/T09_mechanism.csv) · [Paired continuous tests](publication/results/tables/T06_paired_continuous_tests.csv)
+
+### Motion prediction audit
+
+| Predictor | Pedestrians | Mean ADE (cm) | Mean FDE (cm) |
+|:---|---:|---:|---:|
+| CV | 145 | 18.14 | 31.91 |
+| ECMH | 145 | **11.68** | **21.86** |
+
+Person-weighted means, using the internal calibration partition again for this audit; not an independent generalization test. This assesses the empirical prediction component rather than the risk-allocation mechanism itself. [Prediction summary](publication/results/tables/T07_prediction_person_summary.csv).
+
+## Gazebo/PX4 evaluation
+
+![Illustrative Gazebo corridor scene with UAV and pedestrians](publication/results/data/G01_Isometric_v2.png)
+
+This screenshot depicts a separate illustrative corridor configuration; its walls and visual actors are not the quantitative flight scenarios. The measured controlled-time experiments evaluate CV, CA and REMAN on the same 25 scenarios (75 final trials). REMAN completed 23 of 25 trials, compared with 22 of 25 for both CV and CA.
+
+- [Annotated corridor view](publication/results/figures/F13_gazebo_annotated.pdf)
+- [Prescribed flight scenario paths](publication/scenarios/figures/F17_gazebo_scenarios.pdf)
+- [Final flight trial records](analysis/input_M01/E14c_trials.csv)
+
+## Figures and tables
+
+The 17 manuscript figure PDFs are available in [results figures](publication/results/figures/) and [scenario figures](publication/scenarios/figures/). [Tables](publication/results/tables/) contain CSV and LaTeX source files. The statistical and figure-generation pipelines are included.
 
 ## Repository layout
 
@@ -47,20 +115,12 @@ This repository is not yet a standalone installation. The original local project
 
 The two motion-bank arrays are included only in the local private package, not in git. The upstream model checkpoint and three original HBS-derived trajectory partitions must be supplied locally after verification. Raw flight traces remain in the original archive. To verify the flight trace archive locally, extract it and run `python analysis/verify_flight.py /path/to/extracted/E14c_Main flight_recheck.csv`.
 
-## Evaluation overview
+## License and attribution
 
-- Mixed retrospective navigation: 293 scenario instances, CV/ECMH/REMAN.
-- Recorded-motion navigation: 58 matched scenarios, CV/ECMH/REMAN.
-- Synthetic challenge: 250 matched scenarios, CV/CA/ECMH/REMAN.
-- Gazebo/PX4: 25 matched scenarios, CV/CA/REMAN (75 final trials).
+- **Original REMAN research code:** no general public license has been selected yet. An explicit license for original REMAN material will be chosen before public release.
+- **Upstream shared-space navigation code:** MIT License, copyright (c) 2024 Mahsa Golchoubian. The unmodified [upstream license notice](licenses/Golchoubian-MIT.txt) is retained with the [original repository](https://github.com/Golchoubian/UncertaintyAware_DRL_CrowdNav).
+- **HBS-derived trajectories, pretrained checkpoint, empirical bank and other third-party materials:** applicable redistribution conditions are reviewed separately; a software license is not assumed to cover all data and weights.
 
-The archived method identifier `risk_goal` corresponds to REMAN. The flight simulation is a complementary assessment under controlled simulation time rather than a real-time or real-world deployment claim. The recorded-motion evaluation is retrospective; its reused data and geometric interaction measures are not independent evidence of perceived human comfort.
+The framework builds on Golchoubian et al., *Uncertainty-Aware DRL for Autonomous Vehicle Crowd Navigation in Shared Space* (IEEE IV, 2024). The empirical bank uses HBS-derived training observations from the upstream implementation. See [license status](docs/LICENSE_STATUS.md), [data provenance](docs/provenance/) and the [release checklist](docs/RELEASE_CHECKLIST.md).
 
-## Attribution and release
-
-The upstream no-prediction PPO policy and shared-space environment are based on Golchoubian et al., *Uncertainty-Aware DRL for Autonomous Vehicle Crowd Navigation in Shared Space* (IEEE IV, 2024):
-https://github.com/Golchoubian/UncertaintyAware_DRL_CrowdNav
-
-The empirical bank uses HBS-derived training observations from the same upstream implementation. The origin and construction are documented in `docs/provenance/`.
-
-Do not publish this private staging repository or redistribute the upstream code, checkpoint, HBS-derived data, or traces until the respective license and release conditions are reviewed. No third-party license is assigned here. The author will select a license for original work before public release.
+Keep this repository private until release review and standalone reproduction checks are completed.

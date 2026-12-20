@@ -7,8 +7,9 @@
 - [x] Reproduce statistical tables against archived results.
 - [ ] Verify the retained PPO checkpoint and three HBS-derived partitions locally using the read-only checker.
 - [ ] Recover historical flight README (not needed for numerical checks) and complete upstream dependency inventory.
-- [ ] Review upstream licenses, dataset redistribution conditions and author license for original code.
-- [ ] Create a fresh private GitHub repository and commit under the author's own GitHub-linked identity.
+- [x] Verify the primary upstream MIT license and retain the exact license notice.
+- [ ] Review remaining upstream and dataset redistribution conditions; select author-approved license for original code.
+- [x] Create a fresh private GitHub repository and commit under the author's own GitHub-linked identity.
 - [ ] Validate a clean-machine installation and end-to-end experiment smoke tests using authorized local inputs before claiming standalone reproduction.
 
 This package does not contain a manuscript submission, credentials, or publicly released checkpoint. No new navigation experiments or PPO training were performed.
