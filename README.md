@@ -122,5 +122,3 @@ The two motion-bank arrays are included only in the local private package, not i
 - **HBS-derived trajectories, pretrained checkpoint, empirical bank and other third-party materials:** applicable redistribution conditions are reviewed separately; a software license is not assumed to cover all data and weights.
 
 The framework builds on Golchoubian et al., *Uncertainty-Aware DRL for Autonomous Vehicle Crowd Navigation in Shared Space* (IEEE IV, 2024). The empirical bank uses HBS-derived training observations from the upstream implementation. See [license status](docs/LICENSE_STATUS.md), [data provenance](docs/provenance/) and the [release checklist](docs/RELEASE_CHECKLIST.md).
-
-Keep this repository private until release review and standalone reproduction checks are completed.
