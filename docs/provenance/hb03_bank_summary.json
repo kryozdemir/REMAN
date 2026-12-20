@@ -1,0 +1,21 @@
+{
+  "source": "hb_cf_ppo/hb02/unique_train_tracks.csv",
+  "total_windows": 14245,
+  "total_pedestrians": 727,
+  "bank_windows": 11474,
+  "bank_pedestrians": 582,
+  "holdout_windows": 2771,
+  "holdout_pedestrians": 145,
+  "history_duration": 1.0,
+  "future_duration": 1.5,
+  "feature_names": [
+    "speed",
+    "longitudinal_acceleration",
+    "lateral_acceleration",
+    "stationary_heading"
+  ],
+  "validation_used": false,
+  "test_used": false,
+  "ppo_training_steps": 0,
+  "split_seed": 13001
+}

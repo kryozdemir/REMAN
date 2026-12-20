@@ -1,0 +1,19 @@
+       stage                    metric reference                           subset   n     delta    ci_low   ci_high    effect            p  rd_only  ref_only       holm_p
+       E10.5                   success   cv_goal                              all 293  0.006826 -0.014273  0.027433       NaN 5.000000e-01      2.0       0.0 1.000000e+00
+       E10.5                   success ecmh_goal                              all 293  0.003413 -0.014802  0.021579       NaN 1.000000e+00      1.0       0.0 1.000000e+00
+       E11.1                   success   cv_goal                              all  58  0.000000 -0.072769  0.072769       NaN 1.000000e+00      0.0       0.0 1.000000e+00
+       E11.1                   success ecmh_goal                              all  58  0.000000 -0.072769  0.072769       NaN 1.000000e+00      0.0       0.0 1.000000e+00
+       E11.2                   success   ca_goal                              all 250  0.012000 -0.026650  0.049603       NaN 4.531250e-01      5.0       2.0 9.062500e-01
+       E11.2                   success   cv_goal                              all 250  0.044000 -0.006667  0.092060       NaN 7.385254e-03     13.0       2.0 2.215576e-02
+       E11.2                   success ecmh_goal                              all 250  0.004000 -0.024581  0.032043       NaN 1.000000e+00      2.0       1.0 1.000000e+00
+        E14c                   success   ca_goal                              all  25  0.040000 -0.160276  0.229423       NaN 1.000000e+00      1.0       0.0 1.000000e+00
+        E14c minimum_sampled_clearance   ca_goal                              all  25  0.003424 -0.014772  0.022008  0.052308 8.325094e-01      NaN       NaN 9.815719e-01
+        E14c                   success   cv_goal                              all  25  0.040000 -0.160276  0.229423       NaN 1.000000e+00      1.0       0.0 1.000000e+00
+        E14c minimum_sampled_clearance   cv_goal                              all  25  0.010085 -0.013415  0.033916  0.163077 4.907860e-01      NaN       NaN 9.815719e-01
+       E08.1                       ADE        CV person means; calibration reused 145 -0.064625 -0.073595 -0.056375 -0.973170 2.813575e-24      NaN       NaN 2.813575e-24
+       E08.1                       FDE        CV person means; calibration reused 145 -0.100521 -0.115754 -0.086232 -0.955598 1.820261e-23      NaN       NaN 1.820261e-23
+E11_1_social       min_swept_clearance   cv_goal        all-method shared success  56  0.022267  0.005428  0.044612  1.000000 3.345618e-03      NaN       NaN 6.691236e-03
+E11_1_social       min_swept_clearance ecmh_goal        all-method shared success  56  0.010294  0.000189  0.027326  0.688889 6.631603e-02      NaN       NaN 6.631603e-02
+E11_2_social       min_swept_clearance   ca_goal        all-method shared success 230  0.033054  0.022452  0.045047  0.695868 3.708909e-11      NaN       NaN 1.112673e-10
+E11_2_social       min_swept_clearance   cv_goal        all-method shared success 230  0.033365  0.021613  0.046231  0.669146 2.001405e-10      NaN       NaN 4.002810e-10
+E11_2_social       min_swept_clearance ecmh_goal        all-method shared success 230  0.005845  0.001622  0.010402  0.432624 9.821629e-03      NaN       NaN 9.821629e-03

@@ -1,0 +1,18 @@
+{
+  "source": "ped_pred/Data/preprocessed/trajectories_train.cpkl",
+  "source_sha256": "ce363a8d48106a20aa3f2a9a3bf7f363f91ba0a6fb4fc3df852f6da59577ab85",
+  "split": "train",
+  "scenarios": 195,
+  "raw_rows": 68908,
+  "duplicate_rows": 50908,
+  "unique_rows": 18000,
+  "unique_pedestrians": 735,
+  "motion_samples": 15741,
+  "dt": 0.5,
+  "prediction_horizon": 1.5,
+  "near_stationary_threshold": 0.2,
+  "near_stationary_samples": 1258,
+  "validation_used": false,
+  "test_used": false,
+  "ppo_training_steps": 0
+}

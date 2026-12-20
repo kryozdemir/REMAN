@@ -1,0 +1,11 @@
+archived_id,publication_name,scope
+E08.1,Prediction evaluation,145 pedestrians; 2560 eligible moving windows
+E10.5,Mixed scenarios,293 retrospective mixed scenarios
+E11.1,Recorded motion,58 recorded-motion scenarios
+E11.2,Synthetic challenge,250 controlled synthetic scenarios
+E12,Geometric interaction analysis,Replay of recorded-motion and synthetic challenge evaluations; not independent
+E11_1_social,Recorded motion replay,Paired clearance analysis
+E11_2_social,Synthetic challenge replay,Paired clearance analysis
+E14c,Gazebo/PX4,25 matched flight scenarios; 75 final trials
+S5_02,Illustrative Gazebo case,Selected recorded case; not separate evaluation
+E15,Illustrative corridor scene,Visualization only; separate from quantitative flight trials

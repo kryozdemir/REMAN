@@ -1,0 +1,20 @@
+{
+  "collected_at": "2026-12-19T23:51:29.542524+03:00",
+  "cpu": "Intel Core i7-7700HQ, 4 cores, 8 threads",
+  "memory_reported": "15 GiB",
+  "GPU": "NVIDIA GeForce GTX 1050 Ti, 4096 MiB, driver 580.196.07",
+  "python": "3.9.25 (main, Nov  3 2025, 22:33:05) ",
+  "packages": {
+    "torch": "1.12.1+cpu",
+    "numpy": "1.20.3",
+    "scipy": "1.10.0",
+    "pandas": "1.5.2",
+    "gym": "0.15.7",
+    "matplotlib": "3.6.2"
+  },
+  "notes": [
+    "Post-experiment snapshot; historical host identity for all protocols not independently confirmed.",
+    "Docker inspect failed because of local permission restrictions; archived pinned digest retained.",
+    "clip_action definitions were not collected."
+  ]
+}

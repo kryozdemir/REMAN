@@ -1,0 +1,60 @@
+{
+  "unique_track_rows": 18000,
+  "unique_track_pedestrians": 735,
+  "duplicate_ped_frame_rows": 0,
+  "numpy_version": "2.3.5",
+  "pandas_version": "2.2.3",
+  "files": {
+    "hypothesis_bank.npz": {
+      "sha256": "b69720434c7e9feb502699f71b7a42a270c457fbfdaf15c2dd713da670b93b86",
+      "matches_frozen_manifest": true,
+      "windows": 11474,
+      "pedestrians": 582,
+      "unique_windows": 11474,
+      "dt": 0.5,
+      "feature_shape": [
+        11474,
+        4
+      ],
+      "future_shape": [
+        11474,
+        3,
+        2
+      ],
+      "all_finite": true,
+      "stationary_heading_windows": 919,
+      "rebuild_identity_exact": true,
+      "rebuild_dt_exact": true,
+      "rebuild_max_abs_error": {
+        "features": 4.440892098500626e-16,
+        "futures": 8.881784197001252e-16
+      }
+    },
+    "internal_holdout.npz": {
+      "sha256": "5477208ed42ea3581ffe1182b0e983f560dda5da8a6ca0a24cd6536ee35fff80",
+      "matches_frozen_manifest": true,
+      "windows": 2771,
+      "pedestrians": 145,
+      "unique_windows": 2771,
+      "dt": 0.5,
+      "feature_shape": [
+        2771,
+        4
+      ],
+      "future_shape": [
+        2771,
+        3,
+        2
+      ],
+      "all_finite": true,
+      "stationary_heading_windows": 187,
+      "rebuild_identity_exact": true,
+      "rebuild_dt_exact": true,
+      "rebuild_max_abs_error": {
+        "features": 4.440892098500626e-16,
+        "futures": 8.881784197001252e-16
+      }
+    }
+  },
+  "shared_pedestrians": 0
+}

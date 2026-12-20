@@ -1,0 +1,26 @@
+{
+  "code_sha256": {
+    "batch.py": "559a799d3317c4a72fc01ffe3dd55370b74fd3f23cf3279fc0da3a152b3a0cc7",
+    "world.py": "9e0e99a693918e566176c229d3d1f6b546db6155aa0e9d53cd306b38539bc09d",
+    "scenarios.py": "a0bbc7b77ca6f26e968ae0d7f8649b4be1bb8a55f807d1bdcdbd96933d7ed583",
+    "run.sh": "e21bf731253e14065b86ae9ebd310cc6bdfcf556955de607b99a2bff0bbc662f",
+    "cv_goal_patch.py": "2617adbc50f116eedc89d81ed60a1dcc03c4b8ac5499b4d39de83b0cd3089fd3",
+    "flight.py": "18d444162748af435bd167ac2a1da117567553c37d7bd8efb741ec759ec2c000",
+    "batch.sh": "48321a5464ebe8b1800a3a2f6367a2a4fce1b66f69867bd62759df09fac9b9df",
+    "ca_goal_patch.py": "e75bce955de93644508cabe3966dc571271dc8d0559c564aaf69361126953a59",
+    "README.md": "562fcd78371857979b23a344c4567b51a7d66f0acd30dba72e4daf619b2c78f2",
+    "controller.py": "a5bf49c489ef9e91649c57b9b6e202409f6105d1eb647a8ee522044a2a82659e"
+  },
+  "image": "px4io/px4-sitl-gazebo@sha256:3b8c020d54dc23f508e90ba39566611a2606138aface2a6404991648382e1a52",
+  "scenario_sha256": "b0b30c003e049a835d1019eeffd3c56181fa06e457e44a2dae4a746bcb1922fb",
+  "capsule_radius": 0.35,
+  "capsule_length": 1.1,
+  "robot_radius_proxy": 0.4,
+  "physics_step": 0.004,
+  "planning_interval": 0.5,
+  "max_navigation_steps": 60,
+  "goal_tolerance": 0.35,
+  "max_attempts": 2,
+  "preferred_speed_mps": 1.0,
+  "recovery_crowd_relocation": true
+}

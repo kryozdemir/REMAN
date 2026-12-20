@@ -1,0 +1,60 @@
+stage,group,method,n,success,rate
+Mixed scenarios,Replay,CV,15,15,1.0
+Mixed scenarios,Replay,ECMH,15,15,1.0
+Mixed scenarios,Replay,REMAN,15,15,1.0
+Mixed scenarios,Replay_new,CV,30,30,1.0
+Mixed scenarios,Replay_new,ECMH,30,30,1.0
+Mixed scenarios,Replay_new,REMAN,30,30,1.0
+Mixed scenarios,S0,CV,50,50,1.0
+Mixed scenarios,S0,ECMH,50,50,1.0
+Mixed scenarios,S0,REMAN,50,50,1.0
+Mixed scenarios,S1,CV,50,50,1.0
+Mixed scenarios,S1,ECMH,50,50,1.0
+Mixed scenarios,S1,REMAN,50,50,1.0
+Mixed scenarios,S2,CV,50,50,1.0
+Mixed scenarios,S2,ECMH,50,50,1.0
+Mixed scenarios,S2,REMAN,50,50,1.0
+Mixed scenarios,S3,CV,50,50,1.0
+Mixed scenarios,S3,ECMH,50,50,1.0
+Mixed scenarios,S3,REMAN,50,50,1.0
+Mixed scenarios,hbs,CV,48,46,0.9583333333333334
+Mixed scenarios,hbs,ECMH,48,47,0.9791666666666666
+Mixed scenarios,hbs,REMAN,48,48,1.0
+Recorded motion,historical,CV,58,56,0.9655172413793104
+Recorded motion,historical,ECMH,58,56,0.9655172413793104
+Recorded motion,historical,REMAN,58,56,0.9655172413793104
+Synthetic challenge,Turn,CA,50,48,0.96
+Synthetic challenge,Turn,CV,50,48,0.96
+Synthetic challenge,Turn,ECMH,50,48,0.96
+Synthetic challenge,Turn,REMAN,50,48,0.96
+Synthetic challenge,Speed change,CA,50,48,0.96
+Synthetic challenge,Speed change,CV,50,46,0.92
+Synthetic challenge,Speed change,ECMH,50,49,0.98
+Synthetic challenge,Speed change,REMAN,50,49,0.98
+Synthetic challenge,Crossing,CA,50,50,1.0
+Synthetic challenge,Crossing,CV,50,50,1.0
+Synthetic challenge,Crossing,ECMH,50,50,1.0
+Synthetic challenge,Crossing,REMAN,50,50,1.0
+Synthetic challenge,Multiple,CA,50,48,0.96
+Synthetic challenge,Multiple,CV,50,44,0.88
+Synthetic challenge,Multiple,ECMH,50,47,0.94
+Synthetic challenge,Multiple,REMAN,50,49,0.98
+Synthetic challenge,Dense,CA,50,48,0.96
+Synthetic challenge,Dense,CV,50,46,0.92
+Synthetic challenge,Dense,ECMH,50,50,1.0
+Synthetic challenge,Dense,REMAN,50,49,0.98
+Gazebo/PX4,constant,CA,5,5,1.0
+Gazebo/PX4,constant,CV,5,5,1.0
+Gazebo/PX4,constant,REMAN,5,5,1.0
+Gazebo/PX4,crossing,CA,5,5,1.0
+Gazebo/PX4,crossing,CV,5,5,1.0
+Gazebo/PX4,crossing,REMAN,5,5,1.0
+Gazebo/PX4,dense_mixed,CA,5,4,0.8
+Gazebo/PX4,dense_mixed,CV,5,4,0.8
+Gazebo/PX4,dense_mixed,REMAN,5,5,1.0
+Gazebo/PX4,speed_change,CA,5,5,1.0
+Gazebo/PX4,speed_change,CV,5,5,1.0
+Gazebo/PX4,speed_change,REMAN,5,5,1.0
+Gazebo/PX4,turn,CA,5,3,0.6
+Gazebo/PX4,turn,CV,5,3,0.6
+Gazebo/PX4,turn,REMAN,5,3,0.6

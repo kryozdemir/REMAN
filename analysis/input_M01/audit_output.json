@@ -1,0 +1,157 @@
+{
+  "navigation": [
+    {
+      "stage": "E10.5",
+      "method": "cv_goal",
+      "n": 293,
+      "success": 291,
+      "success_pct": 99.31740614334471,
+      "outcomes": {
+        "ReachGoal": 291,
+        "Collision": 2
+      }
+    },
+    {
+      "stage": "E10.5",
+      "method": "ecmh_goal",
+      "n": 293,
+      "success": 292,
+      "success_pct": 99.65870307167235,
+      "outcomes": {
+        "ReachGoal": 292,
+        "Collision": 1
+      }
+    },
+    {
+      "stage": "E10.5",
+      "method": "risk_goal",
+      "n": 293,
+      "success": 293,
+      "success_pct": 100.0,
+      "outcomes": {
+        "ReachGoal": 293
+      }
+    },
+    {
+      "stage": "E11.1",
+      "method": "cv_goal",
+      "n": 58,
+      "success": 56,
+      "success_pct": 96.55172413793103,
+      "outcomes": {
+        "ReachGoal": 56,
+        "Timeout": 2
+      }
+    },
+    {
+      "stage": "E11.1",
+      "method": "ecmh_goal",
+      "n": 58,
+      "success": 56,
+      "success_pct": 96.55172413793103,
+      "outcomes": {
+        "ReachGoal": 56,
+        "Timeout": 2
+      }
+    },
+    {
+      "stage": "E11.1",
+      "method": "risk_goal",
+      "n": 58,
+      "success": 56,
+      "success_pct": 96.55172413793103,
+      "outcomes": {
+        "ReachGoal": 56,
+        "Timeout": 2
+      }
+    },
+    {
+      "stage": "E11.2",
+      "method": "ca_goal",
+      "n": 250,
+      "success": 242,
+      "success_pct": 96.8,
+      "outcomes": {
+        "ReachGoal": 242,
+        "Collision": 8
+      }
+    },
+    {
+      "stage": "E11.2",
+      "method": "cv_goal",
+      "n": 250,
+      "success": 234,
+      "success_pct": 93.6,
+      "outcomes": {
+        "ReachGoal": 234,
+        "Collision": 16
+      }
+    },
+    {
+      "stage": "E11.2",
+      "method": "ecmh_goal",
+      "n": 250,
+      "success": 244,
+      "success_pct": 97.6,
+      "outcomes": {
+        "ReachGoal": 244,
+        "Collision": 6
+      }
+    },
+    {
+      "stage": "E11.2",
+      "method": "risk_goal",
+      "n": 250,
+      "success": 245,
+      "success_pct": 98.0,
+      "outcomes": {
+        "ReachGoal": 245,
+        "Collision": 5
+      }
+    },
+    {
+      "stage": "E14c",
+      "method": "ca_goal",
+      "n": 25,
+      "success": 22,
+      "success_pct": 88.0,
+      "outcomes": {
+        "GOAL": 22,
+        "CLEARANCE_VIOLATION": 3
+      }
+    },
+    {
+      "stage": "E14c",
+      "method": "cv_goal",
+      "n": 25,
+      "success": 22,
+      "success_pct": 88.0,
+      "outcomes": {
+        "GOAL": 22,
+        "CLEARANCE_VIOLATION": 3
+      }
+    },
+    {
+      "stage": "E14c",
+      "method": "risk_goal",
+      "n": 25,
+      "success": 23,
+      "success_pct": 92.0,
+      "outcomes": {
+        "GOAL": 23,
+        "CLEARANCE_VIOLATION": 2
+      }
+    }
+  ],
+  "prediction": {
+    "cv_ADE": 0.1847514312848472,
+    "ecmh_ADE": 0.11861879429629696,
+    "cv_FDE": 0.32501921239198317,
+    "ecmh_FDE": 0.2223035684198523
+  },
+  "social_rows": 1174,
+  "checks": {
+    "PASS": 580
+  },
+  "failures": []
+}
